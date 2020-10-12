@@ -1,1 +1,1 @@
-(https://imgur.com/a/f4312Wh)
+[[https://imgur.com/a/f4312Wh]]
